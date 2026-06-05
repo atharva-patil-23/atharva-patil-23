@@ -1,78 +1,80 @@
-# 👋 Hey there! I'm Atharva Patil
+```
+  ██████╗ ██████╗ ███╗   ███╗███████╗    ████████╗ ██████╗     ██████╗ ██████╗  ██████╗ ██████╗ 
+ ██╔════╝██╔═══██╗████╗ ████║██╔════╝    ╚══██╔══╝██╔═══██╗    ██╔══██╗██╔══██╗██╔═══██╗██╔══██╗
+ ██║     ██║   ██║██╔████╔██║█████╗         ██║   ██║   ██║    ██████╔╝██████╔╝██║   ██║██║  ██║
+ ██║     ██║   ██║██║╚██╔╝██║██╔══╝         ██║   ██║   ██║    ██╔═══╝ ██╔══██╗██║   ██║██║  ██║
+ ╚██████╗╚██████╔╝██║ ╚═╝ ██║███████╗       ██║   ╚██████╔╝    ██║     ██║  ██║╚██████╔╝██████╔╝
+  ╚═════╝ ╚═════╝ ╚═╝     ╚═╝╚══════╝       ╚═╝    ╚═════╝     ╚═╝     ╚═╝  ╚═╝ ╚═════╝ ╚═════╝
+```
 
-### 🚀 Full-Stack Developer | MERN + AI Enthusiast | Building the Future
+<h3 align="center">i build things. some of them actually work.</h3>
 
-> Third-year Engineering student passionate about creating scalable web applications with AI integration. Currently building production-ready projects and actively seeking **Summer 2025 internship opportunities**.
-
-## 🛠️ Tech Stack
-
-**Frontend:**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend:**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**AI & Tools:**
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-## 🔥 Current Focus
-
-- 🏗️ **Building:** AI-powered task management platform with real-time collaboration
-- 🌟 **Learning:** Advanced system design patterns and microservices architecture  
-- 🎯 **Goal:** Complete 5 production-ready projects by September 2025
-- 💼 **Seeking:** Full-stack development internship opportunities
-
-## 📊 GitHub Stats
-
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=atharva-patil-23&show_icons=true&theme=dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atharva-patil-23&layout=compact&theme=dark&hide_border=true)
-
-![Profile Views](https://komarev.com/ghpvc/?username=atharva-patil-23&color=blue)
-
-## 🚀 Featured Projects
-
-### 🤖 FlowAI - AI Task Management Platform *(In Progress)*
-> Smart task prioritization using GPT-4 | Real-time collaboration | Advanced analytics
-> 
-> **Tech:** React, Node.js, MongoDB, OpenAI API, Socket.io
-> 
-> [🔗 Live Demo](https://flow-ai-navy.vercel.app) | [📂 Repository](https://github.com/atharva-patil-23/Flow-Ai)
-
-### 🤖 Convo - A realtime chat application
-> Responsive real-time chatting application built with the MERN stack and Socket.IO for seamless instant messaging.
-> 
-> **Tech:** TailwindCSS, React, Node.js, MongoDB, Express.js, Socket.io
-> 
-> [🔗 Live Demo](https://convo-client-ten.vercel.app) | [📂 Repository](https://github.com/atharva-patil-23/Convo)
-
-### 🤖 DevBay - A blogging platform for devs.
-> DevBay is a developer-focused blogging platform .It allows developers to share insights, tutorials, and project updates in a clean and minimalist interface.
-> 
-> **Tech:** TailwindCSS, React, Node.js, MongoDB, Express.js.
-> 
->[📂 Repository](https://github.com/atharva-patil-23/devbay)
-
-
-*More exciting projects coming soon...*
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-patil-081198258/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/apatil_twt)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anpatil.1223@gmail.com)
+<p align="center">
+  <img src="https://img.shields.io/badge/status-building-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/open%20to-work-blue?style=flat-square" />
+</p>
 
 ---
 
-💡 *"Code is poetry written for machines to understand and humans to admire"*
+**21. Pune. Graduating July '26.**  
+Applied AI → that's the lane. Not "AI enthusiast." I mean I've shipped production systems with real users.
 
-⭐ **Open to internship opportunities | Available for interesting projects | Always learning something new**
+Looking for **Applied AI Engineer** or **AI Product** roles. Pune onsite or remote. Available now.
+
+---
+
+### 🚢 things i've shipped
+
+**[CHA-Buyer-Exporter WhatsApp Agent](https://github.com/atharva-patil-23)** — production coordination layer for Indian export SMEs. Three parties (CHA, exporter, buyer), one WhatsApp thread, zero dropped balls. Identity-protected buyer comms, async document routing, APScheduler reminders.
+> FastAPI · Twilio · Claude API · SQLite · Python
+
+---
+
+**[FlowAI](https://flow-ai-navy.vercel.app)** — AI-powered task management platform. Smart prioritization with GPT-4, real-time collaboration, advanced analytics. [code ↗](https://github.com/atharva-patil-23/Flow-Ai)
+> React · Node.js · MongoDB · OpenAI API · Socket.io
+
+---
+
+**[SimpleForm](https://github.com/atharva-patil-23)** — Tally-style form builder SaaS. Hybrid anon+auth architecture, RLS trust boundaries, Stripe billing. 🔨 building.
+> Next.js · Supabase · Stripe · TypeScript
+
+---
+
+**[Convo](https://convo-client-ten.vercel.app)** — real-time chat app. Clean UI, instant delivery. [code ↗](https://github.com/atharva-patil-23/Convo)
+> React · Node.js · MongoDB · Express · Socket.io · TailwindCSS
+
+---
+
+### 🧰 stack i actually use
+
+```python
+stack = {
+    "ai_layer":   ["Claude API", "LangChain", "LangGraph", "OpenAI", "ChromaDB"],
+    "backend":    ["Python", "FastAPI", "Node.js", "Express"],
+    "frontend":   ["Next.js", "React", "TypeScript", "TailwindCSS"],
+    "databases":  ["PostgreSQL", "MongoDB", "Supabase", "Redis"],
+    "learning":   ["RAG pipelines", "multi-agent orchestration", "AWS"],
+}
+```
+
+---
+
+### 📊 github activity
+
+<div align="center">
+
+[![activity graph](https://github-readme-activity-graph.vercel.app/graph?username=atharva-patil-23&theme=tokyo-night&hide_border=true&area=true&custom_title=contribution%20graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+![profile views](https://komarev.com/ghpvc/?username=atharva-patil-23&color=blueviolet&style=flat-square&label=profile+views)
+
+</div>
+
+---
+
+### 📬 find me
+
+[![linkedin](https://img.shields.io/badge/linkedin-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atharva-patil-081198258/)
+[![x/twitter](https://img.shields.io/badge/x-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/apatil_twt)
+[![email](https://img.shields.io/badge/email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:anpatil.1223@gmail.com)
+
+*open to Applied AI / AI Product roles · fresher by title, not by the work*
