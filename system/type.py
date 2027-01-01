@@ -16,7 +16,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "assets"
 RED, BLACK, WHITE, GREY = "#d10a1e", "#08080a", "#f4f1ec", "#a39e98"
-HEADS = [("projects", "PROJECTS", "任務"), ("open-source", "OPEN SOURCE", "仲間"), ("stack", "STACK", "忍具"), ("stats", "STATS", "懸賞金")]
+HEADS = [("projects", "PROJECTS"), ("open-source", "OPEN SOURCE"), ("stack", "STACK"), ("stats", "STATS")]
 CARDS = [
     ("cha-agent", "CHA AGENT", ["WhatsApp agent that collects and checks", "customs documents for Indian exporters"], "CLAUDE / FASTAPI / TWILIO / SQLITE"),
     ("mayfly", "MAYFLY", ["Desktop pet that lives 6 to 10 days, writes", "you a letter, then dies for real"], "ELECTRON / FASTAPI / NEXT.JS"),
@@ -48,19 +48,15 @@ def svg(w, h, body, defs=""):
 
 
 def banner():
-    glow = f'<radialGradient id="glow" cx=".8" cy=".5" r=".55"><stop offset="0" stop-color="#40050b"/><stop offset="1" stop-color="{BLACK}" stop-opacity="0"/></radialGradient>'
-    return svg(1692, 600, f'''<rect width="1692" height="600" fill="url(#glow)"/>
-<g filter="url(#rough)">{text(1076, 492, "暁", 520, "mai", RED)}</g>
-<g filter="url(#fleck)">{text(68, 318, "ATHARVA", 278, "anton", extra='letter-spacing="-2"')}{text(70, 546, "PATIL", 216, "anton", "none", f'stroke="{WHITE}" stroke-width="3.5" letter-spacing="1"')}</g>
-<rect x="548" y="404" width="8" height="142" fill="{RED}"/>{text(582, 440, "I BUILD THINGS.", 42, "barlowb", extra='letter-spacing="2"')}
-{text(582, 488, "SOME OF THEM ACTUALLY WORK.", 42, "barlowb", extra='letter-spacing="2"')}{text(582, 543, "APPLIED AI / FULL STACK / PUNE", 32, "barlow", GREY, 'letter-spacing="3"')}
-<text x="1630" y="62" style="font:400 29px mai;writing-mode:vertical-rl;letter-spacing:10px" fill="{WHITE}">海賊王に俺はなる</text>''',
-               glow + worn("rough", .02, -4.5, 3) + worn("fleck", .045, -2.7, 9))
+    glow = f'<radialGradient id="glow" cx=".82" cy=".4" r=".6"><stop offset="0" stop-color="#4a060d"/><stop offset="1" stop-color="{BLACK}" stop-opacity="0"/></radialGradient>'
+    return svg(1692, 540, f'''<rect width="1692" height="540" fill="url(#glow)"/>
+<g filter="url(#fleck)">{text(64, 350, "ATHARVA", 304, "anton", extra='textLength="966"')}{text(1078, 350, "PATIL", 304, "anton", "none", f'stroke="{WHITE}" stroke-width="4" textLength="548"')}</g>
+<rect x="68" y="404" width="9" height="88" fill="{RED}"/>{text(104, 440, "I BUILD THINGS. SOME OF THEM ACTUALLY WORK.", 46, "barlowb", extra='letter-spacing="2"')}
+{text(104, 491, "APPLIED AI / FULL STACK / PUNE", 35, "barlow", GREY, 'letter-spacing="3"')}''', glow + worn("fleck", .045, -2.7, 9))
 
 
-def heading(en, jp, seed):
-    return svg(1692, 150, f'''<path d="M0 0H34L10 150H0Z" fill="{RED}"/><g filter="url(#rough)"><text x="1660" y="122" text-anchor="end" style="font:400 120px mai;letter-spacing:14px" fill="{RED}">{jp}</text></g>
-<g filter="url(#fleck)">{text(70, 117, en, 102, "anton", extra='letter-spacing="2"')}</g>''', worn("rough", .03, -4.2, 5 + seed) + worn("fleck", .055, -2.7, 12 + seed))
+def heading(name, seed):
+    return svg(1692, 150, f'''<path d="M0 0H34L10 150H0Z" fill="{RED}"/><g filter="url(#fleck)">{text(70, 117, name, 102, "anton", extra='letter-spacing="2"')}</g>''', worn("fleck", .055, -2.7, 12 + seed))
 
 
 def card(i, name, lines, tools):
@@ -83,7 +79,7 @@ def also(i, name, line):
 
 def render(name, art):
     w, h, markup = art
-    fonts = "".join(f"@font-face{{font-family:{f};src:url(file://{ROOT}/fonts/{f}.woff2)}}" for f in ("anton", "barlow", "barlowb", "mai"))
+    fonts = "".join(f"@font-face{{font-family:{f};src:url(file://{ROOT}/fonts/{f}.woff2)}}" for f in ("anton", "barlow", "barlowb"))
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         page, shot = Path(tmp, "p.html"), Path(tmp, "s.png")
         page.write_text(f"<!doctype html><meta charset=utf-8><style>{fonts}body{{margin:0}}svg{{display:block}}text{{white-space:pre}}</style>{markup}", encoding="utf-8")
@@ -93,7 +89,7 @@ def render(name, art):
 
 
 if __name__ == "__main__":
-    jobs = [("banner", banner())] + [(f"h-{s}", heading(en, jp, i)) for i, (s, en, jp) in enumerate(HEADS)] + [(c[0], card(i, *c[1:])) for i, c in enumerate(CARDS)]
+    jobs = [("banner", banner())] + [(f"h-{s}", heading(name, i)) for i, (s, name) in enumerate(HEADS)] + [(c[0], card(i, *c[1:])) for i, c in enumerate(CARDS)]
     jobs += [("wicket", wicket())] + [(a[0], also(i, *a[1:])) for i, a in enumerate(ALSO)]
     with ThreadPoolExecutor(6) as pool:
         list(pool.map(lambda j: render(*j), jobs))
