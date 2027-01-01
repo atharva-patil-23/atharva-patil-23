@@ -75,8 +75,8 @@ def year(s):
     line = curve(pts)
     o = ""
     for i, (n, label) in enumerate([(s["total"], "contributions, past year"), (s["active"], "active days"), (s["best"], "days, best streak"), (s["merged"], "public PRs merged")]):
-        o += text(70 + i * 412, 128, f"{n:,}", 104, WHITE, "anton") + text(72 + i * 412, 174, label, 34, GREY)
-    o += text(70, 240, "Contributions per week", 30)
+        o += text(68 + i * 412, 128, f"{n:,}", 104, WHITE, "anton") + text(69 + i * 412, 174, label, 34, GREY)
+    o += text(69, 240, "Contributions per week", 30)
     for v in range(0, int(top) + 1, step):
         o += f'<path d="M{X0} {y(v):.1f}H{X1}" stroke="{GRID}" stroke-width="2"/>' + text(X0 - 16, y(v) + 9, v, 27, GREY, anchor="end")
     last = None
