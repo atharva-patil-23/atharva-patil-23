@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Draws the "past year" chart from public GitHub activity into assets/year-*.svg.
+"""Draws the contributions chart from public GitHub activity into assets/year.svg.
 
     GH_TOKEN=... python3 system/build.py
 
 Runs every morning from .github/workflows/system.yml. Standard library only.
-The illustrations are drawn separately by system/art/render.py.
+The banner, headings and project cards are drawn separately by system/type.py.
 """
+import base64
 import datetime as dt
 import json
 import os
@@ -14,15 +15,15 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-sys.path.insert(0, str(ROOT / "art"))
-from lib import faces  # noqa: E402
-
 USER = "atharva-patil-23"
-W, H, X0, X1, TOP, BASE = 1240, 470, 50, 1190, 196, 408
-THEME = {
-    "light": dict(ink="#22263a", sub="#6b6672", grid="#e9e1d2", line="#2f5590", dot="#d8432c", page="#ffffff"),
-    "dark": dict(ink="#f2e7d5", sub="#a9a6b4", grid="#232a42", line="#6f93d6", dot="#ee7b4c", page="#0d1117"),
-}
+W, H, X0, X1, TOP, BASE = 1692, 640, 96, 1630, 270, 552
+RED, BLACK, WHITE, GREY, GRID = "#d10a1e", "#08080a", "#f4f1ec", "#a39e98", "#232327"
+
+
+def faces(*names):
+    """Fonts embedded as data, because an SVG shown as an image cannot load files."""
+    data = lambda n: base64.b64encode((ROOT / "fonts" / f"{n}.woff2").read_bytes()).decode()
+    return "".join(f"@font-face{{font-family:{n};src:url(data:font/woff2;base64,{data(n)}) format('woff2')}}" for n in names)
 
 
 def fetch():
@@ -59,12 +60,12 @@ def curve(pts):
     return d
 
 
-def text(x, y, s, size, fill, font="gothic", anchor="start"):
+def text(x, y, s, size, fill=WHITE, font="barlow", anchor="start"):
     return f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{anchor}" style="font:400 {size}px {font}" fill="{fill}">{s}</text>'
 
 
-def chart(s, mode):
-    c, weeks = THEME[mode], s["weeks"]
+def year(s):
+    weeks = s["weeks"]
     peak = max(n for _, n in weeks) or 1
     step = next(k for k in (5, 10, 20, 25, 50, 100, 200, 500, 1000) if peak / k <= 4)
     top = max(peak, step)
@@ -73,32 +74,32 @@ def chart(s, mode):
     pts = [(x(i), y(n)) for i, (_, n) in enumerate(weeks)]
     line = curve(pts)
     o = ""
-    for i, (n, label) in enumerate([(s["total"], "contributions"), (s["active"], "active days"), (s["best"], "days, best streak"), (s["merged"], "public PRs merged")]):
-        o += text(4 + i * 312, 72, f"{n:,}", 72, c["ink"], "mincho") + text(7 + i * 312, 108, label, 23, c["sub"])
+    for i, (n, label) in enumerate([(s["total"], "contributions, past year"), (s["active"], "active days"), (s["best"], "days, best streak"), (s["merged"], "public PRs merged")]):
+        o += text(70 + i * 412, 128, f"{n:,}", 104, WHITE, "anton") + text(72 + i * 412, 174, label, 34, GREY)
+    o += text(70, 240, "Contributions per week", 30)
     for v in range(0, int(top) + 1, step):
-        o += f'<path d="M{X0} {y(v):.1f}H{X1}" stroke="{c["grid"]}" stroke-width="1.5"/>' + text(X0 - 14, y(v) + 6, v, 18, c["sub"], anchor="end")
+        o += f'<path d="M{X0} {y(v):.1f}H{X1}" stroke="{GRID}" stroke-width="2"/>' + text(X0 - 16, y(v) + 9, v, 27, GREY, anchor="end")
     last = None
     for i, (d, _) in enumerate(weeks):
         month = dt.date.fromisoformat(d).strftime("%b")
-        if month != last and 1 <= i < len(weeks) - 1 and (last or i):
-            o += text(x(i), BASE + 32, month, 19, c["sub"])
+        if month != last and 1 <= i < len(weeks) - 1:
+            o += text(x(i), BASE + 44, month, 28, GREY)
         last = month
-    o += f'<path d="{line}L{X1} {BASE}H{X0}Z" fill="url(#sea)"/><path d="{line}" fill="none" stroke="{c["line"]}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>'
+    o += f'<path d="{line}L{X1} {BASE}H{X0}Z" fill="url(#fade)"/><path d="{line}" fill="none" stroke="{RED}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>'
     k = max(range(len(weeks)), key=lambda i: weeks[i][1])
     d = dt.date.fromisoformat(weeks[k][0])
     right = k < len(weeks) * .7
-    o += f'<circle cx="{pts[k][0]:.1f}" cy="{pts[k][1]:.1f}" r="7" fill="{c["dot"]}" stroke="{c["page"]}" stroke-width="3"/>'
-    o += text(pts[k][0] + (18 if right else -18), pts[k][1] + 7, f"{weeks[k][1]} in the week of {d:%B} {d.day}", 21, c["ink"], anchor="start" if right else "end")
+    o += f'<circle cx="{pts[k][0]:.1f}" cy="{pts[k][1]:.1f}" r="9" fill="{WHITE}" stroke="{BLACK}" stroke-width="4"/>'
+    o += text(pts[k][0] + (22 if right else -22), pts[k][1] + 10, f"{weeks[k][1]} in the week of {d:%B} {d.day}", 30, anchor="start" if right else "end")
     label = f"{s['total']} contributions in the past year on {s['active']} active days, best streak {s['best']} days, {s['merged']} public pull requests merged. Busiest week: {weeks[k][1]} contributions, starting {d:%B} {d.day}."
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{label}"><title>{label}</title>
-<style>{faces("mincho", "gothic")}</style>
-<defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c['line']}" stop-opacity=".3"/><stop offset="1" stop-color="{c['line']}" stop-opacity=".06"/></linearGradient></defs>
-{text(4, 158, "Contributions per week", 21, c["ink"])}{o}</svg>
+<style>{faces("anton", "barlow")}</style>
+<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{RED}" stop-opacity=".55"/><stop offset="1" stop-color="{RED}" stop-opacity=".08"/></linearGradient></defs>
+<rect width="{W}" height="{H}" fill="{BLACK}"/>{o}</svg>
 """
 
 
 if __name__ == "__main__":
     stats = fetch()
-    for mode in THEME:
-        (ROOT.parent / "assets" / f"year-{mode}.svg").write_text(chart(stats, mode), encoding="utf-8")
+    (ROOT.parent / "assets" / "year.svg").write_text(year(stats), encoding="utf-8")
     print({k: v for k, v in stats.items() if k != "weeks"})

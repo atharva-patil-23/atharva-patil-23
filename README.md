@@ -1,54 +1,21 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Atharva Patil. i build things. some of them actually work. A straw-hat kid and a headband kid watch a pirate ship cross the sunset."></picture>
+<p align="center"><img src="assets/banner.webp" width="100%" align="top" alt="Atharva Patil. I build things. Some of them actually work. Applied AI, full stack, Pune."><img src="https://i.giphy.com/media/yzWxW50V4W8Bq/giphy.webp" width="50%" align="top" alt="Itachi opens his eye and the Sharingan turns red"><img src="https://i.giphy.com/media/ahuAbqDXfE8h0Il82j/giphy.webp" width="50%" align="top" alt="Luffy against a blood-red sky, hat over his eyes"></p>
 
-<p align="center">
-Applied AI and full-stack, from Pune.<br>
-<a href="https://x.com/apatil_twt">X</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/atharva-patil-081198258/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:anpatil.1223@gmail.com">Email</a>
-</p>
+<p align="center"><a href="https://x.com/apatil_twt"><img src="https://img.shields.io/badge/X-08080a?style=for-the-badge&logo=x&logoColor=d10a1e" alt="X"></a> <a href="https://www.linkedin.com/in/atharva-patil-081198258/"><img src="https://img.shields.io/badge/LinkedIn-08080a?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:anpatil.1223@gmail.com"><img src="https://img.shields.io/badge/Email-08080a?style=for-the-badge&logo=gmail&logoColor=d10a1e" alt="Email"></a></p>
 
-<br>
+<p align="center"><img src="assets/h-projects.webp" width="100%" align="top" alt="Projects"><a href="https://github.com/atharva-patil-23/cha-buyer-exporter-ai"><img src="assets/cha-agent.webp" width="50%" align="top" alt="CHA Agent: a WhatsApp agent that collects and checks customs documents for Indian exporters. Claude, FastAPI, Twilio, SQLite."></a><a href="https://github.com/atharva-patil-23/mayfly"><img src="assets/mayfly.webp" width="50%" align="top" alt="Mayfly: a desktop pet that lives 6 to 10 days, writes you a letter, then dies for real. Electron, FastAPI, Next.js."></a><a href="https://github.com/atharva-patil-23/SimpleForms-"><img src="assets/simpleforms.webp" width="50%" align="top" alt="SimpleForms: forms that ask one question at a time, need no account and embed in two lines. Next.js, Supabase, TypeScript."></a><a href="https://github.com/atharva-patil-23/FlowAi"><img src="assets/flowai.webp" width="50%" align="top" alt="FlowAI: an AI task manager with live collaboration. React, Node.js, MongoDB, OpenAI."></a><a href="https://github.com/atharva-patil-23/Convo"><img src="assets/convo.webp" width="50%" align="top" alt="Convo: real-time chat. React, Express, MongoDB, Socket.IO."></a><a href="https://github.com/atharva-patil-23/devbay"><img src="assets/devbay.webp" width="50%" align="top" alt="DevBay: a blogging platform for developers. React, Express, MongoDB."></a></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" width="100%" alt="Projects"></picture>
+<p align="center"><a href="https://simple-forms-three.vercel.app"><img src="https://img.shields.io/badge/SimpleForms%20live-08080a?style=for-the-badge&logo=vercel&logoColor=d10a1e" alt="SimpleForms live demo"></a> <a href="https://flow-ai-7onz.vercel.app"><img src="https://img.shields.io/badge/FlowAI%20live-08080a?style=for-the-badge&logo=vercel&logoColor=d10a1e" alt="FlowAI live demo"></a> <a href="https://convo-client-ten.vercel.app"><img src="https://img.shields.io/badge/Convo%20live-08080a?style=for-the-badge&logo=vercel&logoColor=d10a1e" alt="Convo live demo"></a></p>
 
-<p align="center">
-<a href="https://github.com/atharva-patil-23/cha-buyer-exporter-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cha-agent-dark.webp"><img src="assets/cha-agent-light.webp" width="49%" alt="CHA Export Agent. A WhatsApp agent that collects and checks customs documents for Indian exporters. Claude, FastAPI, Twilio, SQLite."></picture></a>
-<a href="https://github.com/atharva-patil-23/mayfly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mayfly-dark.webp"><img src="assets/mayfly-light.webp" width="49%" alt="mayfly. A desktop pet that lives for 6 to 10 days, writes you a letter, then dies for real. Electron, FastAPI, Next.js."></picture></a>
-<a href="https://github.com/atharva-patil-23/SimpleForms-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/simpleforms-dark.webp"><img src="assets/simpleforms-light.webp" width="49%" alt="SimpleForms. Forms that ask one question at a time. No account needed, embeds in two lines. Next.js, Supabase, TypeScript."></picture></a>
-<a href="https://github.com/atharva-patil-23/FlowAi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flowai-dark.webp"><img src="assets/flowai-light.webp" width="49%" alt="FlowAI. A task manager that ranks your work for you, with live team collaboration. React, Node.js, MongoDB, OpenAI."></picture></a>
-<a href="https://github.com/atharva-patil-23/Convo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/convo-dark.webp"><img src="assets/convo-light.webp" width="49%" alt="Convo. Real-time chat that shows who is online and keeps your message history. React, Express, MongoDB, Socket.IO."></picture></a>
-<a href="https://github.com/atharva-patil-23/devbay"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/devbay-dark.webp"><img src="assets/devbay-light.webp" width="49%" alt="DevBay. A quiet blogging platform for developers to share insights and tutorials. React, Express, MongoDB."></picture></a>
-</p>
+<p align="center"><img src="assets/h-open-source.webp" width="100%" align="top" alt="Open source"><a href="https://github.com/apache/wicket/pulls?q=is%3Apr+is%3Amerged+author%3Aatharva-patil-23"><img src="assets/wicket.webp" width="50%" align="top" alt="Apache Wicket, 5 pull requests merged: change the roles that may create a component in one step, do not store a page after its session has ended, look up stored pages under the right lock, use long for the sizes of uploads and stored pages, generate the key of a session only once."></a><img src="https://i.giphy.com/media/CchzkJJ6UrQmQ/giphy.webp" width="50%" align="top" alt="Itachi turns and his Sharingan becomes the Mangekyo"><a href="https://github.com/PipedreamHQ/pipedream/pull/17678"><img src="assets/pipedream.webp" width="33.33%" align="top" alt="Pipedream: calendar component fix"></a><a href="https://github.com/stdlib-js/stdlib/pull/7628"><img src="assets/stdlib.webp" width="33.33%" align="top" alt="stdlib: EditorConfig lint fixes"></a><a href="https://github.com/layer5io/layer5/pull/6628"><img src="assets/layer5.webp" width="33.33%" align="top" alt="Layer5: Code of Conduct heading"></a></p>
 
-<p align="center">
-Try them live: <a href="https://simple-forms-three.vercel.app">SimpleForms</a> &nbsp;·&nbsp; <a href="https://flow-ai-7onz.vercel.app">FlowAI</a> &nbsp;·&nbsp; <a href="https://convo-client-ten.vercel.app">Convo</a>
-</p>
+<p align="center"><img src="assets/h-stack.webp" width="100%" align="top" alt="Stack"></p>
 
-<br>
+<p align="center"><img src="https://img.shields.io/badge/Python-08080a?style=for-the-badge&logo=python&logoColor=d10a1e" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-08080a?style=for-the-badge&logo=typescript&logoColor=d10a1e" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-08080a?style=for-the-badge&logo=javascript&logoColor=d10a1e" alt="JavaScript"> <img src="https://img.shields.io/badge/React-08080a?style=for-the-badge&logo=react&logoColor=d10a1e" alt="React"> <img src="https://img.shields.io/badge/Next.js-08080a?style=for-the-badge&logo=nextdotjs&logoColor=d10a1e" alt="Next.js"> <img src="https://img.shields.io/badge/Tailwind-08080a?style=for-the-badge&logo=tailwindcss&logoColor=d10a1e" alt="Tailwind"> <img src="https://img.shields.io/badge/Node.js-08080a?style=for-the-badge&logo=nodedotjs&logoColor=d10a1e" alt="Node.js"> <img src="https://img.shields.io/badge/Express-08080a?style=for-the-badge&logo=express&logoColor=d10a1e" alt="Express"> <img src="https://img.shields.io/badge/FastAPI-08080a?style=for-the-badge&logo=fastapi&logoColor=d10a1e" alt="FastAPI"> <img src="https://img.shields.io/badge/Electron-08080a?style=for-the-badge&logo=electron&logoColor=d10a1e" alt="Electron"> <img src="https://img.shields.io/badge/MongoDB-08080a?style=for-the-badge&logo=mongodb&logoColor=d10a1e" alt="MongoDB"> <img src="https://img.shields.io/badge/PostgreSQL-08080a?style=for-the-badge&logo=postgresql&logoColor=d10a1e" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Supabase-08080a?style=for-the-badge&logo=supabase&logoColor=d10a1e" alt="Supabase"> <img src="https://img.shields.io/badge/Redis-08080a?style=for-the-badge&logo=redis&logoColor=d10a1e" alt="Redis"> <img src="https://img.shields.io/badge/Claude%20API-08080a?style=for-the-badge&logo=claude&logoColor=d10a1e" alt="Claude API"> <img src="https://img.shields.io/badge/LangChain-08080a?style=for-the-badge&logo=langchain&logoColor=d10a1e" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-08080a?style=for-the-badge&logo=langgraph&logoColor=d10a1e" alt="LangGraph"> <img src="https://img.shields.io/badge/OpenAI-08080a?style=for-the-badge" alt="OpenAI"> <img src="https://img.shields.io/badge/ChromaDB-08080a?style=for-the-badge" alt="ChromaDB"></p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-open-source-dark.svg"><img src="assets/h-open-source-light.svg" width="100%" alt="Open source"></picture>
+<p align="center">Learning now: RAG pipelines, multi-agent orchestration, AWS</p>
 
-**Apache Wicket**, a Java web framework. Five merged changes:
-- [Generate the key of a session only once](https://github.com/apache/wicket/pull/2328)
-- [Use long for the sizes of uploads and stored pages](https://github.com/apache/wicket/pull/2330)
-- [Look up pages of GroupingPageStore under its lock](https://github.com/apache/wicket/pull/2333)
-- [Do not store a page after its session has ended](https://github.com/apache/wicket/pull/2336)
-- [Change the roles that may create a component in one step](https://github.com/apache/wicket/pull/2349)
+<p align="center"><img src="assets/h-stats.webp" width="100%" align="top" alt="Stats"><img src="assets/year.svg" width="100%" align="top" alt="Contributions per week over the past year, with totals. Redrawn every morning."></p>
 
-Smaller fixes in [Pipedream](https://github.com/PipedreamHQ/pipedream/pull/17678), [stdlib](https://github.com/stdlib-js/stdlib/pull/7628) and [Layer5](https://github.com/layer5io/layer5/pull/6628).
+<p align="center"><img src="https://i.giphy.com/media/LCijfi5hHS6WyIWy8V/giphy.webp" width="50%" align="top" alt="Zoro with three swords drawn, King of Hell style"><img src="https://i.giphy.com/media/6YI7OKi61KmrzGkLkx/giphy.webp" width="50%" align="top" alt="Zoro's blade glowing red in front of his face"></p>
 
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-tools-dark.svg"><img src="assets/h-tools-light.svg" width="100%" alt="Tools"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="100%" alt="Python, TypeScript, JavaScript, React, Next.js, Tailwind, Node.js, Express, FastAPI, Claude, LangChain, LangGraph, MongoDB, PostgreSQL, Supabase, Redis, Electron"></picture>
-
-<p align="center">
-Also OpenAI and ChromaDB. Currently learning RAG pipelines, multi-agent orchestration and AWS.
-</p>
-
-<br>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-year-dark.svg"><img src="assets/h-year-light.svg" width="100%" alt="The past year"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg"><img src="assets/year-light.svg" width="100%" alt="Contributions per week over the past year, with totals. Updated daily."></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ending-dark.svg"><img src="assets/ending-light.svg" width="100%" alt="To be continued"></picture>
+<p align="center"><sub>Clips from One Piece and Naruto, linked from GIPHY. They belong to their creators.</sub></p>
